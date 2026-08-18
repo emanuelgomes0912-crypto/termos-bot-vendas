@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bot de Vendas — Termos e Privacidade</title>
+<style>
+:root{--bg:#0f1115;--card:#161a21;--border:#262b35;--text:#dfe3ea;--muted:#9aa3b2;--accent:#22c55e;}
+*{box-sizing:border-box;}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65;}
+header{padding:40px 20px 20px;text-align:center;border-bottom:1px solid var(--border);}
+header h1{margin:0 0 6px;font-size:1.6rem;}
+header p{color:var(--muted);margin:0;font-size:.95rem;}
+nav{display:flex;justify-content:center;gap:16px;margin-top:16px;}
+nav a{color:var(--text);background:var(--card);border:1px solid var(--border);padding:8px 16px;border-radius:8px;text-decoration:none;font-size:.9rem;}
+nav a:hover{border-color:var(--accent);}
+main{max-width:760px;margin:0 auto;padding:32px 20px 80px;}
+h2{font-size:1.15rem;margin-top:36px;color:#fff;border-left:3px solid var(--accent);padding-left:10px;}
+h1.section-title{font-size:1.4rem;color:#fff;margin-top:56px;padding-top:16px;border-top:1px solid var(--border);}
+p,li{color:var(--text);font-size:.97rem;}
+ul{padding-left:22px;}
+.updated{text-align:center;color:var(--muted);font-size:.85rem;margin-top:4px;}
+.aviso{background:var(--card);border:1px solid var(--border);border-left:3px solid #f59e0b;padding:12px 16px;border-radius:8px;font-size:.9rem;color:var(--muted);}
+footer{text-align:center;padding:24px;color:var(--muted);font-size:.8rem;border-top:1px solid var(--border);}
+a{color:var(--accent);}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bot de Vendas</h1>
+  <p>Termos de Serviço e Política de Privacidade</p>
+  <p class="updated">Última atualização: 16 de agosto de 2026</p>
+  <nav>
+    <a href="#termos">Termos de Serviço</a>
+    <a href="#privacidade">Política de Privacidade</a>
+  </nav>
+</header>
+<main>
+
+<h1 id="termos" class="section-title">Termos de Serviço</h1>
+
+<p>Estes Termos de Serviço ("Termos") regulam o uso do bot de Discord <strong>Bot de Vendas</strong>
+("Bot", "nós"), desenvolvido e mantido de forma independente para auxiliar a operação de lojas
+dentro de servidores do Discord. Ao adicionar o Bot a um servidor (guild) ou interagir com ele de
+qualquer forma — inclusive como comprador em um canal de compra criado pelo Bot — você ("Usuário",
+"você") concorda integralmente com estes Termos. Se você não concorda, não utilize o Bot.</p>
+
+<h2>1. Descrição do serviço</h2>
+<p>O Bot é uma ferramenta de vitrine e vendas para servidores de Discord, oferecendo, entre outras
+funções: criação de painéis e produtos, canais privados de compra, apuração de pagamento via Pix
+(incluindo verificação automática por e-mail e leitura opcional de comprovantes por OCR), controle
+de estoque, sistema de carteira/saldo e solicitação de saque entre servidores, avaliações de
+compra e sistema de licenciamento por chave ("Key").</p>
+
+<div class="aviso">O Bot é uma ferramenta de <strong>facilitação e organização</strong> das vendas.
+A relação comercial (produto vendido, entrega, garantia, reembolso) é sempre entre o
+<strong>dono/vendedor da loja</strong> e o <strong>comprador</strong>. Não somos parte nessa
+transação e não processamos pagamentos diretamente — apenas exibimos a chave Pix informada pelo
+dono da loja e ajudamos a conferir se um pagamento caiu.</p></div>
+
+<h2>2. Sistema de licenciamento (Keys)</h2>
+<ul>
+  <li>O uso do Bot em um servidor depende da ativação de uma Key gerada pelo desenvolvedor,
+  resgatada pelo dono da loja através do painel de configuração.</li>
+  <li>Existem Keys gratuitas e pagas; a Key paga libera recursos adicionais por servidor, como
+  troca de nome/foto do Bot naquele servidor específico, sem afetar os demais.</li>
+  <li>Keys podem ser revogadas a nosso critério em casos de uso indevido, fraude, compartilhamento
+  não autorizado ou violação destes Termos, sem direito a reembolso quando aplicável.</li>
+</ul>
+
+<h2>3. Responsabilidade sobre vendas e pagamentos</h2>
+<ul>
+  <li>O dono/vendedor de cada loja é o único responsável por definir preços, descrições, prazos
+  de entrega, política de reembolso e pela entrega efetiva do produto ao comprador.</li>
+  <li>A verificação automática de Pix (por e-mail ou OCR de comprovante) é uma conveniência
+  operacional e <strong>não constitui garantia</strong> de recebimento correto do valor; erros de
+  leitura, atrasos de compensação bancária ou falhas na conexão com o e-mail podem ocorrer.</li>
+  <li>O Bot não guarda nem processa dados de cartão de crédito/débito. A negociação é feita
+  exclusivamente via chave Pix informada pelo próprio vendedor.</li>
+  <li>Disputas comerciais (produto não entregue, produto diferente do anunciado, etc.) devem ser
+  resolvidas diretamente entre comprador e vendedor; o desenvolvedor do Bot não medeia nem garante
+  reembolsos.</li>
+</ul>
+
+<h2>4. Carteira e saques</h2>
+<p>O Bot pode manter um saldo interno por servidor, decorrente de vendas realizadas, permitindo ao
+dono/vendedor solicitar saque para uma chave Pix informada por ele no momento do pedido. A
+confirmação do saque (transferência real do valor) é feita manualmente pelo desenvolvedor/operador
+do Bot fora da plataforma Discord; o Bot apenas registra o pedido e o status (pendente, confirmado
+ou recusado).</p>
+
+<h2>5. Cadastro e permissões</h2>
+<p>Configurar a loja (painéis, produtos, Pix, canais, cargos, saques) requer permissão de
+Administrador no servidor ou autorização expressa do dono do Bot. O uso indevido de permissões
+administrativas do Discord para configurar o Bot é de responsabilidade de quem o fez.</p>
+
+<h2>6. Uso aceitável</h2>
+<p>Ao usar o Bot, você concorda em não:</p>
+<ul>
+  <li>Utilizar o Bot para vender produtos ou serviços ilegais, fraudulentos ou que violem os
+  <a href="https://discord.com/terms" target="_blank" rel="noopener">Termos de Serviço do Discord</a>
+  e as <a href="https://discord.com/guidelines" target="_blank" rel="noopener">Diretrizes da Comunidade</a>;</li>
+  <li>Enviar comprovantes de pagamento falsos ou adulterados, ou tentar burlar a verificação de
+  Pix de qualquer forma;</li>
+  <li>Explorar falhas ou vulnerabilidades do Bot com intenção de obter produtos, saldo ou saques
+  indevidamente;</li>
+  <li>Revender, redistribuir ou clonar o código-fonte do Bot sem autorização expressa.</li>
+</ul>
+
+<h2>7. Disponibilidade do serviço</h2>
+<p>Fazemos o possível para manter o Bot disponível, mas não garantimos operação ininterrupta. O
+Bot pode ficar temporariamente indisponível por manutenção, atualizações, falhas de hospedagem,
+instabilidade da API do Discord ou indisponibilidade do serviço de e-mail usado na verificação de
+Pix. Não nos responsabilizamos por perdas decorrentes de indisponibilidade do serviço, incluindo
+pedidos de compra que fiquem sem resposta após um reinício do Bot.</p>
+
+<h2>8. Limitação de responsabilidade</h2>
+<p>O Bot é fornecido "como está", sem garantias de qualquer tipo. Não nos responsabilizamos por
+danos indiretos, perda de dados, perda de saldo, disputas comerciais entre comprador e vendedor,
+ou prejuízos decorrentes do uso ou da impossibilidade de uso do Bot.</p>
+
+<h2>9. Alterações nos Termos</h2>
+<p>Podemos atualizar estes Termos a qualquer momento. Alterações relevantes serão refletidas nesta
+página com a data de atualização revisada. O uso continuado do Bot após uma alteração representa
+aceitação dos novos Termos.</p>
+
+<h2>10. Encerramento</h2>
+<p>Podemos remover o Bot de qualquer servidor, suspender ou revogar Keys/licenças a qualquer
+momento em caso de violação destes Termos, sem aviso prévio.</p>
+
+<h2>11. Contato</h2>
+<p>Dúvidas sobre estes Termos podem ser enviadas para
+<strong>emanuelgomes0912@gmail.com</strong>.</p>
+
+
+<h1 id="privacidade" class="section-title">Política de Privacidade</h1>
+
+<p>Esta Política de Privacidade explica quais dados o bot de Discord <strong>Bot de Vendas</strong>
+("Bot", "nós") coleta, como são usados, armazenados e protegidos, em conformidade com os
+requisitos do Discord para aplicativos verificados.</p>
+
+<h2>1. Dados que coletamos</h2>
+<p>Para funcionar, o Bot pode coletar e armazenar automaticamente:</p>
+<ul>
+  <li><strong>Identificadores do Discord:</strong> ID do usuário, ID do servidor (guild) e ID de
+  canais/mensagens relacionados a painéis, produtos e canais de compra;</li>
+  <li><strong>Dados de configuração da loja:</strong> painéis, produtos, preços, estoque, chave
+  Pix informada pelo dono/vendedor e canais/cargos configurados;</li>
+  <li><strong>Dados de transação de compra:</strong> quantidade, valor, status do pedido e — quando
+  a verificação automática está em uso — dados extraídos do comprovante ou do e-mail de aviso de
+  Pix recebido (nome de quem pagou, valor, data/hora e código da transação), usados apenas para
+  conferir se aquele pagamento específico corresponde ao pedido em aberto;</li>
+  <li><strong>Imagens de comprovante:</strong> quando o comprador envia um print de comprovante,
+  a imagem pode ser processada por OCR (leitura de texto) no momento do envio para tentar
+  identificar valor e código da transação; a imagem em si não é salva em disco pelo Bot;</li>
+  <li><strong>Dados de carteira e saque:</strong> saldo por servidor e, quando solicitado um
+  saque, a chave Pix informada pelo dono/vendedor para receber o valor;</li>
+  <li><strong>Avaliações:</strong> nota (1 a 5 estrelas) e comentário opcional deixado pelo
+  comprador após a confirmação de uma compra;</li>
+  <li><strong>Histórico de vendas:</strong> um registro em HTML da conversa do canal de compra é
+  gerado e anexado ao canal de logs configurado pelo dono da loja, no momento em que a venda é
+  confirmada;</li>
+  <li><strong>Registros técnicos (logs):</strong> erros e eventos operacionais usados para
+  manutenção e correção de falhas.</li>
+</ul>
+<p>O Bot <strong>não acessa</strong> dados de cartão de crédito/débito nem senhas. O acesso à caixa
+de e-mail usado para verificação automática de Pix é feito com uma credencial própria do
+desenvolvedor/operador do Bot (não do comprador ou vendedor), restrito à leitura de e-mails de
+notificação de recebimento.</p>
+
+<h2>2. Como usamos os dados</h2>
+<ul>
+  <li>Operar painéis, produtos, estoque e o fluxo de compra em canais privados;</li>
+  <li>Conferir automaticamente, quando possível, se um pagamento Pix correspondente a um pedido
+  foi recebido;</li>
+  <li>Registrar vendas concluídas para fins de histórico e prestação de contas ao dono da loja;</li>
+  <li>Processar pedidos de saque de saldo acumulado;</li>
+  <li>Exibir avaliações de compra a futuros compradores;</li>
+  <li>Validar e controlar a expiração de licenças (Keys) por servidor;</li>
+  <li>Diagnosticar e corrigir falhas técnicas.</li>
+</ul>
+<p>Não vendemos, alugamos ou compartilhamos seus dados com terceiros para fins de publicidade.</p>
+
+<h2>3. Armazenamento e retenção</h2>
+<p>Os dados de configuração de cada loja ficam armazenados em arquivo próprio por servidor, na
+hospedagem do Bot. Mensagens trocadas nos canais de compra <strong>não são salvas em disco</strong>
+pelo Bot — apenas lidas no momento em que o canal é fechado, para gerar o registro em HTML
+enviado ao canal de logs configurado pelo dono da loja, que passa a ser responsável por esse
+registro dali em diante. Dados de transação, carteira e avaliações são mantidos enquanto o Bot
+estiver ativo no servidor ou pelo tempo necessário para fins de suporte e auditoria.</p>
+
+<h2>4. Compartilhamento de dados</h2>
+<p>Os dados coletados são utilizados exclusivamente para o funcionamento do Bot e da loja em que
+foram gerados. Podem ser compartilhados apenas quando exigido por lei, ordem judicial, ou para
+investigar violação destes Termos e da Política de Privacidade.</p>
+
+<h2>5. Remoção do Bot e exclusão de dados</h2>
+<p>Ao remover o Bot de um servidor, os dados de configuração daquela loja podem ser excluídos
+automaticamente ou mantidos por um período razoável antes da exclusão definitiva, conforme
+necessidade operacional (por exemplo, para concluir um saque em andamento).</p>
+<p>Donos de loja ou compradores podem solicitar a exclusão de dados específicos entrando em
+contato pelo e-mail informado na seção "Contato" abaixo.</p>
+
+<h2>6. Segurança</h2>
+<p>Adotamos medidas técnicas razoáveis para proteger os dados armazenados, incluindo chaves Pix e
+dados de transação, contra acesso não autorizado, alteração ou destruição indevida. Nenhum
+sistema é 100% seguro, e não podemos garantir segurança absoluta.</p>
+
+<h2>7. Menores de idade</h2>
+<p>O uso do Bot segue os requisitos mínimos de idade estabelecidos pelos
+<a href="https://discord.com/terms" target="_blank" rel="noopener">Termos de Serviço do Discord</a>.
+Não coletamos intencionalmente dados adicionais de menores além dos fornecidos naturalmente pelo
+uso da plataforma Discord.</p>
+
+<h2>8. Alterações nesta Política</h2>
+<p>Esta Política pode ser atualizada periodicamente. Alterações relevantes serão refletidas nesta
+página com a data de atualização revisada.</p>
+
+<h2>9. Contato</h2>
+<p>Para dúvidas, solicitações de acesso ou exclusão de dados, entre em contato pelo e-mail
+<strong>emanuelgomes0912@gmail.com</strong>.</p>
+
+</main>
+<footer>
+  Bot de Vendas — Todos os direitos reservados.
+</footer>
+</body>
+  </html>
